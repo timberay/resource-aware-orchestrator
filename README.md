@@ -1,4 +1,4 @@
-# Batch Job Scheduler
+# Resource-Aware Orchestrator
 
 This is a Bash-based helper that organizes batch jobs for more than 70 service boxes. It checks how busy the computer is and works only when there is enough room and during the night.
 
@@ -39,7 +39,7 @@ This is a Bash-based helper that organizes batch jobs for more than 70 service b
 ## Project Structure
 
 ```text
-batchjob-scheduler/
+resource-aware-orchestrator/
 ├── bin/
 │   ├── scheduler.sh    # The main brain and command center
 │   ├── monitor.sh      # The body check tool (10 resource metrics)
