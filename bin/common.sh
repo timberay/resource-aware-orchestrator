@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # bin/common.sh
-# Common environment and helper functions for Batch Job Scheduler
+# Common environment and helper functions for Resource-Aware Orchestrator
 
 # 1. Base Directory Discovery
 # This script is located in bin/, so PROJECT_ROOT is one level up

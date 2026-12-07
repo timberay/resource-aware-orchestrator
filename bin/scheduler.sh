@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # bin/scheduler.sh
-# Batch Job Scheduler Main Script
+# Resource-Aware Orchestrator Main Script
 
 source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
 
@@ -614,7 +614,7 @@ COMMIT;")
     # advisory lock is on the inode, so write-truncation does not break it.
     printf '%s\n' "$$" >"$LOCK_FILE"
 
-    log "Batch Job Scheduler Started."
+    log "Resource-Aware Orchestrator Started."
 
     # Automatic Log Cleanup moved to loop
     LAST_LOG_CLEANUP=""

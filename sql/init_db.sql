@@ -1,5 +1,5 @@
 -- sql/init_db.sql
--- Batch Job Scheduler Schema
+-- Resource-Aware Orchestrator Schema
 
 -- Services Table
 CREATE TABLE IF NOT EXISTS services (
